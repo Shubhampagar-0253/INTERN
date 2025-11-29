@@ -1,0 +1,33 @@
+.navbar {
+    right-padding:30px;
+  display: flex;
+  justify-content: space-between;
+  background: white;
+  box-shadow: 0 2px 10px #ddd;
+}
+
+.nav-left img {
+    height:60px;
+  width: 180px;
+}
+
+.nav-right {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.nav-right a {
+  text-decoration: none;
+  color: #00345B;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.nav-btn {
+  padding: 10px 20px;
+  background: #00AFAA;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}

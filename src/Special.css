@@ -1,0 +1,149 @@
+/* -------- MAIN SECTION -------- */
+.specialities {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+  padding: 50px 0;
+}
+
+/* Specialities heading */
+.specialities h2 {
+  font-size: 28px;
+  color: #00345B;
+  margin-bottom: 30px;
+}
+
+/* -------- SPECIALITY CARDS GRID -------- */
+.spec-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-bottom: 60px;
+}
+
+.spec-card {
+  padding: 20px;
+}
+
+.spec-card img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.spec-card p {
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 10px;
+  color: #00345B;
+}
+
+/* -------- HOW HOSPIONE WORKS HEADINGS -------- */
+.specialities p {
+  color: #00aeca;
+  font-weight: 600;
+  margin-top: 40px;
+  margin-bottom: 8px;
+}
+
+.specialities h1 {
+  color: #00345B;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+/* -------- CIRCULAR STEPS SECTION -------- */
+.steps-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 40px 0;
+}
+
+.step-card {
+  text-align: center;
+  width: 22%;
+}
+
+.step-card img {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  object-fit: cover;
+
+  /* dotted border like screenshot */
+  border: 4px dotted #18b6c4;
+  padding: 6px;
+}
+
+.step-card p {
+  font-size: 18px;
+  color: #00345B;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+/* -------- CONTACT BOX -------- */
+.contact-box {
+  width: 70%;
+  margin: 10px auto;
+  background: #0b1340;
+  border-radius: 6px;
+  color: white;
+}
+
+.contact-box span {
+  color: #00aeca;
+  cursor: pointer;
+  font-weight: 600;
+}
+/* -------- APPOINTMENT BOX -------- */
+.appointment-box {
+  width: 85%;
+  margin: 60px auto;
+  background: #00a7a7;         /* teal background like screenshot */
+  padding: 40px 30px;
+  border-radius: 15px;
+  text-align: center;
+  color: white;
+}
+
+.appointment-box h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.form-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 25px;
+}
+
+.form-row input,
+.form-row select {
+  width: 100%;
+  padding: 15px 20px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: white;
+  color: #333;
+}
+
+.book-btn {
+  margin-top: 15px;
+  padding: 14px 40px;
+  background: #0b1340;     
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 2px 4px 8px rgba(0,0,0,0.15);
+}
+
